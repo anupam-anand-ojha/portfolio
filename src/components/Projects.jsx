@@ -50,7 +50,7 @@ function Projects() {
       github: "https://github.com/anupam-anand-ojha/ChatBeez-Frontend",
       live: "https://chatbeez.vercel.app",
     },
-     {
+    {
       title: "Muzeek",
       image: "/p2.png",
       desc: "Role-based music platform where artists upload songs and users enjoy seamless streaming.",
@@ -66,7 +66,14 @@ function Projects() {
       github: "https://github.com/anupam-anand-ojha/resumify-ai-backend",
       live: "https://getresumify.vercel.app",
     },
-   
+    {
+      title: "KahanAI",
+      image: "/p6.png",
+      desc: "AI-powered storytelling platform that generates immersive, personalized stories across multiple genres using AI integration.",
+      tech: "React • Node.js • Express • MongoDB • Gemini API",
+      github: "https://github.com/anupam-anand-ojha/kahanAi-frontend",
+      live: "https://kahanai.vercel.app",
+    },
   ];
 
   return (
