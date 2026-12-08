@@ -70,7 +70,7 @@ function Projects() {
       title: "KahanAI",
       image: "/p6.png",
       desc: "AI-powered storytelling platform that generates immersive, personalized stories across multiple genres using AI integration.",
-      tech: "React • Node.js • Express • MongoDB • Gemini API",
+      tech: "React • Express • MongoDB • LLM APIs",
       github: "https://github.com/anupam-anand-ojha/kahanAi-frontend",
       live: "https://kahanai.vercel.app",
     },
